@@ -1,6 +1,6 @@
 # EchoFrame
 
-EchoFrame은 합성 초음파 영상을 재생하고, 밝기와 대비를 바꿔 원본과 비교할 수 있는 Windows 데스크톱 앱입니다. C#과 WPF로 만든 포트폴리오 프로젝트입니다.
+EchoFrame은 코드로 생성한 초음파 예제 영상을 재생하고, 원본과 보정 결과를 비교할 수 있는 C#과 WPF로 만든 포트폴리오 프로젝트입니다.
 
 ![EchoFrame의 원본·보정 비교 화면과 프레임 북마크](docs/preview.png)
 
@@ -13,7 +13,7 @@ EchoFrame은 합성 초음파 영상을 재생하고, 밝기와 대비를 바꿔
 
 ## 실행 방법
 
-Windows에서 Visual Studio에 **.NET 데스크톱 개발** 워크로드와 **.NET 9 SDK**를 준비합니다. 저장소를 내려받아 `EchoFrame.csproj`를 열고 **F5**를 눌러 실행하세요. 별도로 준비할 영상 파일은 없습니다.
+Windows에서 Visual Studio에 **.NET 데스크톱 개발** 워크로드와 **.NET 8 SDK**를 준비합니다. 저장소를 내려받아 `EchoFrame.csproj`를 열고 **F5**를 눌러 실행하세요. 별도로 준비할 영상 파일은 없습니다.
 
 ## 사용해 보기
 
